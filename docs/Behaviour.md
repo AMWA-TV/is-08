@@ -224,7 +224,7 @@ The Device MUST undertake to apply the parameter changes to the underlying audio
 - `activate_scheduled_absolute` - the absolute time indicated by the `requested_time` field
 - `activate_scheduled_relative` - the relative time after message receipt indicated by the `requested_time` field
 
-See the [Timestamps](#Timestamps) section for more details on the required interpretation of the timestamps for scheduled activations.
+See the [Timestamps](#timestamps) section for more details on the required interpretation of the timestamps for scheduled activations.
 
 Once an activation has been completed the resulting changes to the map MUST be reflected in the `active` endpoint. The `activation` object in the `active` endpoint MUST contain the details of the last activation to have taken place.
 
